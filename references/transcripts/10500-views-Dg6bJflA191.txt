@@ -1,0 +1,9 @@
+I gave Claude a real floor plan to see if it can replace an architect. It's a house from 1954, and Claude got 
+the total area right, 776 square feet. But one question it can't answer decides whether your ceiling stays 
+up. It read every room size on the plan. It found the closets and the basement stairs. It laid out the 
+furniture around a clear path to the kitchen. It even redrew the whole plan to scale. But anything not 
+written on the plan is a guess. The bathroom had no size, so I asked three times, five and a half feet wide, 
+then six. Then I asked if I could knock down the wall between the kitchen and the living room. Here's that 
+question. Which walls hold the house up? A floor plan doesn't show it, and Claude said so. Treat it as 
+load-bearing and call an engineer. So worry if you sketch simple layouts for a living, not if you sign off on 
+structure. Comment floor plan, and I'll send you the full test with my prompts.

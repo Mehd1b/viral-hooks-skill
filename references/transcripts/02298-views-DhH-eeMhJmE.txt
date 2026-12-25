@@ -1,0 +1,8 @@
+OpenAI charges for Skydive, and someone rebuilt it for free in 30 minutes. That's the maker's own number, for 
+version 1. It's called Freefall. You talk, your Mac clicks. Skydive starts at $100 a month and only runs 
+OpenAI's model. Freefall is free. You bring the model, on your own key. Claude, Gemini, GPT, or a local one. 
+What you lose is reflexes. Skydive watches live video. Freefall's live mode gets about one frame a second. 
+Before you trust it, check this switch. The project's own graphic says Dry Run is the default. In the Mac 
+app, it isn't. It starts on background, which acts for real. So start in Dry Run. It shows every step and 
+touches nothing. And ask any agent that clicks for you. What can it see? What does it do without asking? How 
+do I stop it? Comment Freefall and I'll send you the full guide.

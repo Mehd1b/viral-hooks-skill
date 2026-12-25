@@ -1,0 +1,8 @@
+That blurred face in your video? A, I can now rebuild it from about a hundred frames, unless you hide it the 
+right way. In one creator's demo, GPT 6.3 Astra did it with a hundred and six. I tested my own face. One 
+pixelated frame. The face matcher finds nothing. But my head moves, so in every frame the blocks land on 
+different spots. Line up a hundred and six, average them, and there I am. Against a thousand strangers, the 
+matcher picked me first. Light blur was worse. One frame was enough. I also gave Astra this pixelated screen. 
+It read the door code. Very heavy blur mostly held, but you can't judge that by eye. A solid black box gave 
+back nothing. So, before you post, cover it with a box, or crop it out. Then check every frame, because one 
+slip is enough. Comment hide, and I'll send you the full guide.

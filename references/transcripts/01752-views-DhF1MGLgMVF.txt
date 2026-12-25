@@ -1,0 +1,8 @@
+AI may be able to read your PIN from a video of your hands, so do this before you unlock your phone in 
+public. A startup called IntelliGence filmed 5 random PINs from behind the phone, screen hidden. Within 10 
+guesses, GPT 6.3 Astra had 4 of them. That's 5 clips from one outside tester, not a claim from OpenAI. Still, 
+the fix is free. Three habits. 1. Use Face ID or your fingerprint in public. No typing, nothing to film. 2. 
+When your phone still wants the code, cover the whole keypad. In a cash machine study, AI got 17% of PINs 
+with 3 quarters covered. With all of it covered, 1%. 3. Turn your hand away from cameras, not just your 
+screen. That test never saw the screen. It saw the thumb. So hide the hand, not just the screen. Comment PIN 
+and I'll send you the full guide.

@@ -1,0 +1,10 @@
+Anthropic created a brand new job and almost nobody noticed. It's called Claude for Small Business. One 
+plugin chases unpaid invoices, preps payroll, and closes the month. Inside QuickBooks, PayPal, and HubSpot, 
+it's been installed more than 900,000 times. But Anthropic ran workshops for over a thousand owners, and 
+nearly two-thirds asked for hands-on help afterwards. Anthropic's own page even points owners to partners who 
+do the setup. That setup is the job. Take one plumber. You add the plugin, run its onboarding so Claude 
+learns his business, and connect Then you set one rule. Claude asks before it sends, posts, or pays. Now he 
+types, which invoices are overdue? Claude ranks them and drafts a reminder for each. And nothing goes out 
+until he taps approve. The catch? Every client needs their own Claude plan. $20 a month for one person. So, 
+start each client with one job they hate doing, and keep approvals on. Comment setup, and I'll send you the 
+step-by-step guide.

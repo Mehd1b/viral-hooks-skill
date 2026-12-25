@@ -1,0 +1,9 @@
+Your AI coding agent isn't dumb. You just never gave it a spec, and GitHub made a free tool to fix that. Take 
+GitHub's own example. Build a photo organizer with albums grouped by date. An agent has to guess everything 
+you left out, grouped by the day you took the photo or the day you uploaded it. GitHub says some guesses will 
+be wrong, and you often find out deep into the build. Now paste the same sentence after slash spec it 
+specify. Before any code, it writes a spec that lists its guesses as assumptions. The biggest ones come back 
+as questions, up to three, with answers to pick from. So a wrong guess costs you one letter, not a rebuild. 
+SpecKit is free, MIT licensed, and works with Claude Code, Copilot, Cursor, and Codex. Read each spec before 
+the next command. That's where wrong guesses hide. Comment spec it, and I'll send you the setup guide with 
+the exact prompt.
